@@ -28,7 +28,7 @@ The OBD2 test board has several components as shown below:&#x20;
 
 **Power jumpers:** Control power to each output by installing Jumpers. GREEN LED confirms power is ON.&#x20;
 
-**Junction blocks:** Route OBD2 signals to the connectors as needed. All signals are broken out and available. More about Junction block functionality below.&#x20;
+**Junction blocks:** Route OBD2 signals to the connectors as needed. All signals except pin 4 (CHASSIS) are broken out and available. More about Junction block functionality below.&#x20;
 
 **CAN termination resistors:** 2 sets of termination resistors are available. These are typically used when using an emulator.&#x20;
 

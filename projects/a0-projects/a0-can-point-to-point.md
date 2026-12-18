@@ -17,7 +17,7 @@ Upload [THIS SKETCH](https://gist.github.com/kenny-macchina/690d95b6c260b15f7945
 
 #### A0 Sketch
 
-Upload [THIS SKETCH](https://gist.github.com/kenny-macchina/5a39add47c97a8fcd16d0d45d8794679) to your A0, which sends a CAN frame on CAN0 when it first turns on, then waits and echos back messages it receives. It requires two libraries, which can be found [here](https://github.com/collin80/esp32\_can) and [here](https://github.com/collin80/can\_common).
+Upload [THIS SKETCH](https://gist.github.com/kenny-macchina/5a39add47c97a8fcd16d0d45d8794679) to your A0, which sends a CAN frame on CAN0 when it first turns on, then, for every frame it receives, sends back a frame with the identifier and each data byte increased by 1. It requires two libraries, which can be found [here](https://github.com/collin80/esp32\_can) and [here](https://github.com/collin80/can\_common).
 
 #### OBD3way Setup
 
@@ -29,4 +29,4 @@ Connect both M2, A0, and OBD3way board as shown below. This connects the CAN0 of
 
 #### Test
 
-Try hitting the reset button on the A0, upon waking up it will send a CAN frame on CAN0 and the M2 should flash, signifying it has received the frame. Then try sending a frame from the M2 to the A0, the A0 should echo it back to the M2 and it should flash again.
+Try hitting the reset button on the A0, upon waking up it will send a CAN frame on CAN0 and the M2 should flash, signifying it has received the frame. Then try sending a frame from the M2 to the A0, the A0 should send the M2 a frame with the identifier and each data byte increased by 1, and it should flash again.

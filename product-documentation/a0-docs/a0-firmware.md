@@ -35,8 +35,6 @@ A _Super Powerful_ CAN bus reverse engineering and capture tool written by Colli
 
 ## Smartphone apps&#x20;
 
-A0 should be compatible with any ELM327 based app.&#x20;
-
 **Android** -  Torque Lite can be found at the link below:
 
 {% embed url="https://play.google.com/store/apps/details?id=org.prowl.torquefree&hl=en_US" %}
@@ -123,8 +121,8 @@ ESP32RET is the firmware shipped pre-loaded on A0, follow these steps to return 
 3. Plug A0 into your computer via USB&#x20;
 4. Run the correct file for your computer
    1. PC - Updater.bat
-   2. MAC - Updater.sh
-   3. Linux - Updater.command
+   2. MAC - updater.command
+   3. Linux - updater.sh
 5. A green light should appear on the A0
 
 {% file src="../../.gitbook/assets/A0-Production.zip" %}
