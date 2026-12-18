@@ -30,21 +30,21 @@ This following table describes the functionality of each pin. Please note that A
 
 | Pin | Schematic name | function       |
 | --- | -------------- | -------------- |
-| 1   | Not connected  | -              |
-| 2   | Not connected  | -              |
-| 3   | Not connected  | -              |
+| 1   | SWC\_BUS       | Not used       |
+| 2   | J1850+\_BUS    | Not used       |
+| 3   | MSC\_BUS+      | Not used       |
 | 4   | **CHASSIS**    | CHASSIS GND    |
 | 5   | **GND**        | Digital GND    |
 | 6   | **HSC\_BUS+**  | **CAN0 HIGH**  |
-| 7   | Not connected  | -              |
-| 8   | Not connected  | -              |
-| 9   | Not connected  | -              |
-| 10  | Not connected  | -              |
-| 11  | Not connected  | -              |
-| 12  | Not connected  | -              |
-| 13  | Not connected  | -              |
+| 7   | 9141\_K\_BUS   | Not used       |
+| 8   | TP2\_NET       | Not used       |
+| 9   | TP1\_NET       | Not used       |
+| 10  | J1850-\_BUS    | Not used       |
+| 11  | MSC\_BUS-      | Not used       |
+| 12  | TP3\_NET       | Not used       |
+| 13  | TP4\_NET       | Not used       |
 | 14  | **HSC\_BUS-**  | **CAN0 LOW**   |
-| 15  | Not connected  | -              |
+| 15  | 9141\_L\_BUS   | Not used       |
 | 16  | **VIN**        | **+12V INPUT** |
 
 ## Processor
@@ -59,7 +59,7 @@ Here is the link to the Espressif ESP32-WROOM32 datasheet: [https://www.espressi
 
 **Use the names in the "Mapped Pin Name" column in your Arduino Sketch.**
 
-A "pin mapping" describes how the different circuits of your M2 are connected to the processor. For example, the Green LED (DS6 on the schematic) is connected to pin 7 (AKA PA14) of the processor. To make things easier from a programming standpoint, we can map this to a pin name, in this case, the green LED is mapped to the name `DS6` (which is compiled to the value 18).
+A "pin mapping" describes how the different circuits of your A0 are connected to the processor.
 
 {% hint style="danger" %}
 **Coming soon, refer to schematic below for now**
@@ -69,7 +69,7 @@ A "pin mapping" describes how the different circuits of your M2 are connected to
 
 CAN ([Controller Area Network](https://en.wikipedia.org/wiki/CAN\_bus)​) bus is a vehicle bus standard used in most cars built after 2006. It is a message-based protocol that allows modules within a car to communicate with one another. While the physical layer is understood and open, the actual meaning of the messages sent over the bus are not. While some messages are legislated to be "standard", the majority of CAN messages in your typical car are not well documented.
 
-The A0 has 1 CAN channel that can interface directly to the CAN bus network of your car. The A0 uses an external TJA1051 CAN transceiver. Here is CAN interface schematic. Note that C19 and C20 are not populated on shipping hardware.&#x20;
+The A0 has 1 CAN channel that can interface directly to the CAN bus network of your car. The A0 uses an external TJA1051 CAN transceiver. Here is CAN interface schematic.&#x20;
 
 ![](<../../.gitbook/assets/2020-08-13 14\_21\_06-SCH-01032 R0 SCHEM.PDF - Adobe Acrobat Reader DC.png>)
 

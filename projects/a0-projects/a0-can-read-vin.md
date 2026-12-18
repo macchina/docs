@@ -25,7 +25,7 @@ Watch the serial monitor. It should print out the VIN of your vehicle.
 
 The Vehicle Identification Number (VIN) can be read from a vehicle using standard OBD-II commands. Several messages must be exchanged because the VIN is too long to fit in a single 8-byte CAN frame.
 
-Standard OBD services are defined in ISO 15031-5. `Service 09 - Request vehicle information` allows requesting the VIN. The network protocol used to split this request over multiple CAN frames is defined in ISO 15765-2.
+Standard OBD services are defined in ISO 15031-5. `Service 09 - Request vehicle information` allows requesting the VIN. The network protocol used to split the reply over multiple CAN frames is defined in ISO 15765-2.
 
 The sequence of messages used to read a VIN is as follows:
 

@@ -23,7 +23,7 @@ Plug A0 into the OBD-II port found beneath the dashboard (usually between the st
 
 #### Test
 
-Try revving your engine and watch as the RPM updates in the serial monitor. You can also try driving and watching the vehicle speed and engine coolant temperature.
+Try revving your engine and watch as the RPM updates in the serial monitor. You can also try driving and have a passenger watch the vehicle speed and engine coolant temperature.
 
 {% hint style="danger" %}
 Always focus on driving!
